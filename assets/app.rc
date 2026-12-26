@@ -1,0 +1,47 @@
+1 24 "assets/app.manifest"
+1 ICON "assets/app.ico"
+2 RCDATA "THIRD-PARTY-NOTICES.txt"
+
+// Native dialogs with owner-drawn headings and buttons. Text is set in UTF-16.
+11 DIALOGEX 0, 0, 224, 132
+STYLE 0x82C808C0
+CAPTION "WindowSnap"
+FONT 9, "Segoe UI"
+BEGIN
+  CONTROL "", 210, "Static", 0x5000000D, 11, 7, 202, 24
+  CONTROL "", 201, "Button", 0x5001000B, 11, 35, 202, 32
+  CONTROL "", 202, "Button", 0x5001000B, 11, 71, 202, 32
+  CONTROL "", 203, "Button", 0x50010003, 12, 109, 200, 16
+END
+
+12 DIALOGEX 0, 0, 230, 88
+STYLE 0x82C808C0
+CAPTION "WindowSnap"
+FONT 9, "Segoe UI"
+BEGIN
+  CONTROL "", 211, "Static", 0x5000000D, 11, 7, 208, 51
+  CONTROL "", 1, "Button", 0x5001000B, 162, 62, 56, 19
+END
+
+1 VERSIONINFO
+ FILEVERSION 1,0,0,0
+ PRODUCTVERSION 1,0,0,0
+ FILEOS 0x40004
+ FILETYPE 0x1
+BEGIN
+  BLOCK "StringFileInfo"
+  BEGIN
+    BLOCK "040904b0"
+    BEGIN
+      VALUE "FileDescription", "WindowSnap"
+      VALUE "FileVersion", "1.0.0"
+      VALUE "ProductName", "WindowSnap"
+      VALUE "ProductVersion", "1.0.0"
+      VALUE "OriginalFilename", "window-snap.exe"
+    END
+  END
+  BLOCK "VarFileInfo"
+  BEGIN
+    VALUE "Translation", 0x409, 1200
+  END
+END
