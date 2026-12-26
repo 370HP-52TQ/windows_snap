@@ -1,0 +1,17 @@
+/target/
+/.build-cargo/
+/dist/
+/github-v1.0/
+/docs/
+/USAGE.md
+/SECURITY_REVIEW.md
+__pycache__/
+*.exe
+*.pdb
+*.zip
+*.log
+.env
+.env.*
+*.key
+*.pem
+*.pfx
